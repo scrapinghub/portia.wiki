@@ -29,7 +29,7 @@ Browser Addon for Portia
 Brief explanation     With Portia a user needs to browse through a website within the Portia webapp and scrape from there. This project hopes to allow users to define new spiders and templates as they normally browse the web without having to specifically open a website within Portia. Using a browser addon a user would be able to launch Portia toolboxes at the click of a button and start scraping straight away.
 Required skills       Javascript
 Difficulty level      Intermediate
-Mentor(s)             |ruairi|_
+Mentor(s)             |jaoquin|_, |ruairi|_
 ====================  =================================
 
 Portia Spider Generation
@@ -41,6 +41,9 @@ Required skills       Python
 Difficulty level      Advanced
 Mentor(s)             |ruairi|_, |shane|_
 ====================  =================================
+
+.. |jaoquin| replace:: Jaoquin Sargiotto
+.. _jaoquin: GSoC-2015-Mentors#wiki-jaoquin
 
 .. |ruairi| replace:: Ruairi Fahy
 .. _ruairi: GSoC-2015-Mentors#wiki-ruairi
