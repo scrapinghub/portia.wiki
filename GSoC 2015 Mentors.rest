@@ -1,6 +1,15 @@
 Mentors for Google Summer of Code 2015
 ======================================
 
+.. _jaoquin
+
+Jaoquin Sargiotto
+-----------------
+
+=============== ======
+Github          https://github.com/jsargiot
+Timezone        UTC-3
+=============== ======
 
 .. _ruairi:
 
