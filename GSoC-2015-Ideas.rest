@@ -16,7 +16,7 @@ Information for Students
 
 If you're interested in participating in GSoC 2015 as a student, you should join the `portia-crawler`_ mailing list and post your questions and ideas there. All Portia development happens at `GitHub Portia repo`_.
 
-.. _scrapy-users: https://groups.google.com/d/forum/portia-scraper
+.. _portia-crawler: https://groups.google.com/d/forum/portia-scraper
 .. _GitHub Portia repo: https://github.com/scrapinghub/portia
 
 Ideas
